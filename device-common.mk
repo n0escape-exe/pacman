@@ -7,6 +7,9 @@
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit_only.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
+# Dolby Atmos
+$(call inherit-product, hardware/dolby/dolby.mk)
+
 # Define this before the first conditional so lunch/dumpvars has a stable default
 # while product makefiles are being parsed.
 PRODUCT_SYSTEM_PARTITIONS_FILE_SYSTEM_TYPE ?= ext4
